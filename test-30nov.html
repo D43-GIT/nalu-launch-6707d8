@@ -600,8 +600,8 @@ body{padding-bottom:96px}
   </details>
   <details class="fold"><summary><span>Shapes, text and where they go</span><i aria-hidden="true"></i></summary>
   <ul class="foldl">
-  <li><b>16:9 or 4:5</b>, your pick for each film. 16:9 is the wide one for the website and real estate sites, 4:5 is the upright one for social feeds</li>
-  <li>Each film comes in one of the two. Want a film in both? The second shape is an add-on for that film</li>
+  <li><b>Every film in 16:9, plus one social shape</b>, included: 4:5 or 9:16, your choice. 16:9 is the wide one for the website and real estate sites</li>
+  <li>Other shapes are on request</li>
   <li><b>For organic and paid.</b> Films come with no text on them. Your team adds the overlays, so you can mix footage and update the message any time</li>
   </ul>
   </details>
@@ -655,10 +655,10 @@ body{padding-bottom:96px}
         <p class="calc-note" id="nHomes" aria-live="polite">A Type, B Type, H Type and C Type.</p>
       </div>
       <div class="calc-row step-row">
-        <div class="step-t"><b>Extra short cuts, per home</b>
-          <small>10 to 15 seconds each, made from footage we already have. Your clips cut together with no text, ready for your team's overlays, and a track made for you if you want one.</small>
-          <span class="price-tag">+A$395 each · 3 for A$1,050</span></div>
-        <div class="step"><button type="button" id="cutDown" aria-label="One fewer extra short cut">−</button><output id="oCuts" aria-live="polite">0</output><button type="button" id="cutUp" aria-label="One more extra short cut">+</button></div>
+        <div class="step-t"><b>Extra short cuts</b>
+          <small>10 to 15 seconds each. Tell us what you need and we will price it.</small>
+          <span class="price-tag">Extra cuts quoted per brief</span></div>
+        <div class="step" style="display:none"><button type="button" id="cutDown" aria-label="One fewer extra short cut">−</button><output id="oCuts" aria-live="polite">0</output><button type="button" id="cutUp" aria-label="One more extra short cut">+</button></div>
       </div>
     </div>
     <div class="addons reveal">
@@ -669,7 +669,7 @@ body{padding-bottom:96px}
     <div class="always reveal"><div class="k">Always included</div>
       <ul>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>A hero model made only for NALU, never used on another project</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>16:9 or 4:5, your pick for each film. The second shape is an add-on per film</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Every film in 16:9 plus one social shape, 4:5 or 9:16, your choice. Other shapes on request</li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Every film is made from your renders and plans</li>
       </ul>
     </div>
@@ -784,9 +784,7 @@ body{padding-bottom:96px}
 <script>
 (function(){
 /* ---------- quote maths (locked) ---------- */
-var PACK=8950,HOME=3750,EXT=950,CUT=395,CUT3=1050;  /* the two cut prices: PROPOSED 27 Nov 2026 */
-/* Three cuts come off the same hero film in one sitting, so three together cost less than
-   three on their own: A$1,050 instead of A$1,185. Six are two packs. */
+var PACK=8950,HOME=3750,EXT=950,CUT=0,CUT3=0;
 function cutCost(per){return Math.floor(per/3)*CUT3+(per%3)*CUT}
 var ORDER=['A','B','H','C'],MINH=3,MAXH=6,MAXCUT=4;
 var MON={5500:['3 months minimum',3,0],4950:['6 months',6,3300],4750:['12 months',12,9000]};
